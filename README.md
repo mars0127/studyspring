@@ -20,6 +20,28 @@ flowchart LR
 
 *Product workflow diagram. The hosted prototype may take a moment to wake up.*
 
+## See StudySpring in action
+
+Actual screenshots captured from [the hosted app](https://studyspring.onrender.com), using an explicitly labelled Biology demo course and original sample notes. These show version `2026.07.23.5`; no private student material is shown.
+
+### Your course workspace
+
+Choose a course, see your saved-material counts, and find your next study action.
+
+![StudySpring course dashboard showing a Biology showcase course, note and flashcard counts, and the daily study plan.](docs/assets/dashboard.png)
+
+### Review a flashcard
+
+Test recall first, then reveal the answer and move through your saved cards.
+
+![StudySpring flashcard review with an example question about mitosis and its revealed answer.](docs/assets/flashcards.png)
+
+### Start focused AI practice
+
+Select a saved topic, see the source size and recommended question count, and request practice questions from that material. This screenshot shows the generation controls, not a generated quiz result.
+
+![StudySpring topic practice panel with a Cell Division source, recommended question count, and Generate AI questions button.](docs/assets/topic-practice.png)
+
 ## Why we built it
 
 A single school course can mean teacher slides, handwritten notes, worksheets, copied text, and long PDF chapters. Students spend time collecting material, but turning it into useful practice is another challenge entirely.
